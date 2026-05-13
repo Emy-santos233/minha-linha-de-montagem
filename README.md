@@ -1,0 +1,1 @@
+[![.github/workflows/minha-linha-de-montagem.yml](https://github.com/Emy-santos233/minha-linha-de-montagem/actions/workflows/minha-linha-de-montagem.yml/badge.svg)](https://github.com/Emy-santos233/minha-linha-de-montagem/actions/workflows/minha-linha-de-montagem.yml)
